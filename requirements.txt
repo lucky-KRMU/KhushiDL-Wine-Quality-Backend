@@ -1,2 +1,6 @@
-tensorflow
+tensorflow-cpu
 scikit-learn
+flask
+flask-cors
+numpy
+pandas
